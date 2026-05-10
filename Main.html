@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Happy Mother's Day | Love & Apology</title>
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Canvas for Confetti (full screen) -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <!-- Music Toggle Button (optional background love song) -->
+    <div class="music-player" id="musicBtn">
+        <i class="fas fa-music"></i>
+        <span>Play</span>
+    </div>
+    <audio id="bgMusic" loop>
+        <source src="#" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Navigation -->
+    <nav class="navbar" data-aos="fade-down">
+        <div class="nav-container">
+            <div class="logo">💖 For My Mom 💖</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#message">My Apology</a></li>
+                <li><a href="#gallery">Memories</a></li>
+                <li><a href="#gifts">Love Gifts</a></li>
+                <li><a href="#letter">Letter</a></li>
+                <li><a href="#timeline">Our Journey</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-shape"></div>
+        <div class="hero-content" data-aos="zoom-in-up">
+            <span class="hero-badge">🌷 Mother's Day 2026 🌷</span>
+            <h1>Happy Mother's Day, <br><span class="highlight">අම්මේ</span></h1>
+            <p class="hero-subtitle">You are my sunshine, my strength, my home, and my greatest blessing.</p>
+            <div class="hero-buttons">
+                <button id="celebrateBtn" class="btn-primary-glow"><i class="fas fa-heart"></i> Celebrate with Confetti</button>
+                <button id="hugOverloadBtn" class="btn-outline-light"><i class="fas fa-hand-holding-heart"></i> Send Infinite Hugs</button>
+                <button id="roseRainBtn" class="btn-outline-light"><i class="fas fa-feather-alt"></i> Rose Petal Rain</button>
+            </div>
+        </div>
+        <div class="hero-floating" data-aos="fade-left">
+            <i class="fas fa-crown"></i>
+            <i class="fas fa-feather-alt"></i>
+            <i class="fas fa-infinity"></i>
+            <i class="fas fa-heartbeat"></i>
+        </div>
+    </section>
+
+    <!-- Apology & Message Section -->
+    <section id="message" class="message-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2><i class="fas fa-comment-dots"></i> Mom, I'm Sorry</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="apology-card" data-aos="flip-up">
+                <div class="apology-icon">💔➡️❤️</div>
+                <p class="apology-text">මම මේ වෙනකන් හරියට දන්නෙ නෑ මොකකට රණ්ඩු උනාද කියලවත්, මම කවදාවත් ඔයත් එක්ක එකට එක කියවලවත් ඔයාට බැනලවත් නෑ, එදා මම එහෙම කෑ ගැහුවෙ මම දන්නෙ නැති මම නොකරපු වැරැද්දකට බැන්න නිසයි.ඔයා ඇවිල්ල ලැප් එක අරන් තියල හරි පොලේ ගැහුවත් මට කමක් නෑ ඇවිල්ලා සතුටින් ඉන්න විතරයි ඕනෙ.එද්දි පරිස්සමට එන්නකො අම්මෙ ඇවිල්ල ආච්චිගෙ කීමටවත් කාගෙවත් කේලම්වලටවත් මාව මරං කන්න හදන්න එපා ලැප් එක අරන් දීල අද වෙනකන් එක මගුලක්වත් මේකෙ බලල නෑ ගේම් ගහල තියෙනව ඒක මම පිලිගන්නව ඒත් කරපු නැති වැරදි මම පිලිගන්නෙ නෑ, මේ කිය්පු වචන වලිනුයි කලින් කියපු දේවල් වලිනුයි හිත රිදුනනම් සමාවෙන්න.😓❤️</p>
+                <div class="signature-line">— Your loving child, always and forever.</div>
+                <button id="forgiveMeBtn" class="forgive-btn"><i class="fas fa-hand-peace"></i> I Love You, Forgive Me Mom</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mom's Photo Gallery with real photo upload & display -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2><i class="fas fa-images"></i> Our Beautiful Memories</h2>
+                <div class="divider"></div>
+                <p class="section-sub">ඔයා කැමති ෆොටෝ එකක් මේකට දාන්න ❤️</p>
+            </div>
+            
+            <!-- Photo Upload Area -->
+            <div class="upload-area" data-aos="fade-right">
+                <label for="momPhotoInput" class="upload-label"><i class="fas fa-cloud-upload-alt"></i> Upload Photo</label>
+                <input type="file" id="momPhotoInput" accept="image/*" style="display: none;">
+                <div id="photoPreview" class="photo-preview">
+                    <div class="preview-placeholder">ඔයා දාන ෆොටෝ එක මෙතන පෙන්නයි 🌸</div>
+                </div>
+                <p class="upload-hint">Upload a beautiful photo of our family to see it framed with love.</p>
+            </div>
+
+            
+    </section>
+
+    <!-- Love Gifts Section (Interactive gift boxes) -->
+    <section id="gifts" class="gifts-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2><i class="fas fa-gift"></i> Love Gifts For You, Mom</h2>
+                <div class="divider"></div>
+                <p>ගිෆ්ට් බටන් එක එබුවට පස්සෙ යටින් එයි කියවන්න . . . </p>
+            </div>
+            <div class="gifts-grid">
+                <div class="gift-card" data-gift="hug" data-aos="flip-left">
+                    <div class="gift-icon"><i class="fas fa-hands-helping"></i></div>
+                    <h3>Infinite Hugs</h3>
+                    <p>A virtual hug that never ends.</p>
+                    <button class="gift-btn openGiftBtn">Open Gift 💝</button>
+                </div>
+                <div class="gift-card" data-gift="flowers" data-aos="flip-left" data-aos-delay="100">
+                    <div class="gift-icon"><i class="fas fa-seedling"></i></div>
+                    <h3>Eternal Flowers</h3>
+                    <p>A garden of roses that never wilt, just like my love.</p>
+                    <button class="gift-btn openGiftBtn">Open Gift 🌹</button>
+                </div>
+                <div class="gift-card" data-gift="letter" data-aos="flip-left" data-aos-delay="200">
+                    <div class="gift-icon"><i class="fas fa-envelope-open-text"></i></div>
+                    <h3>Heartfelt Letter</h3>
+                    <p>A handwritten digital letter from my soul.</p>
+                    <button class="gift-btn openGiftBtn">Open Gift ✉️</button>
+                </div>
+                <div class="gift-card" data-gift="star" data-aos="flip-left" data-aos-delay="300">
+                    <div class="gift-icon"><i class="fas fa-star-of-life"></i></div>
+                    <h3>Star Promise</h3>
+                    <p>I promise to make you proud every single day.</p>
+                    <button class="gift-btn openGiftBtn">Open Gift ⭐</button>
+                </div>
+                <div class="gift-card" data-gift="cake" data-aos="flip-left" data-aos-delay="400">
+                    <div class="gift-icon"><i class="fas fa-birthday-cake"></i></div>
+                    <h3>Sweet Memories Cake</h3>
+                    <p>A slice of all our sweet moments together.</p>
+                    <button class="gift-btn openGiftBtn">Open Gift 🎂</button>
+                </div>
+                <div class="gift-card" data-gift="heartbeat" data-aos="flip-left" data-aos-delay="500">
+                    <div class="gift-icon"><i class="fas fa-heartbeat"></i></div>
+                    <h3>Heartfelt Promise</h3>
+                    <p>I promise to never let pride come between us again.</p>
+                    <button class="gift-btn openGiftBtn">Open Gift 💖</button>
+                </div>
+            </div>
+            <div id="giftReveal" class="gift-reveal-area"></div>
+        </div>
+    </section>
+
+    <!-- Timeline / Our Journey Section -->
+    <section id="timeline" class="timeline-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2><i class="fas fa-road"></i> Our Beautiful Journey</h2>
+                <div class="divider"></div>
+                <p>Every moment with you is a treasure</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-icon"><i class="fas fa-baby-carriage"></i></div>
+                    <div class="timeline-content">
+                        <h3>My First Steps</h3>
+                        <p>You held my hand and taught me to walk. You've never stopped guiding me since.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="timeline-content">
+                        <h3>School Days</h3>
+                        <p>You stayed up late helping me with homework and believed in me always.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-icon"><i class="fas fa-heart"></i></div>
+                    <div class="timeline-content">
+                        <h3>Every Sacrifice</h3>
+                        <p>You gave up so much just to see me smile. I will never forget that.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                    <div class="timeline-content">
+                        <h3>Today & Forever</h3>
+                        <p>I'll Work hard for our familys future.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personal Letter Section (big letter with love) -->
+    <section id="letter" class="letter-section">
+        <div class="container">
+            <div class="letter-card" data-aos="zoom-in">
+                <div class="letter-header">
+                    <i class="fas fa-pen-fancy"></i> A Special Letter to My Mother
+                    <i class="fas fa-heart" style="color:#e75480;"></i>
+                </div>
+                <div class="letter-body">
+                    <p>Dear Mom,</p>
+                    <p>බැනගත්තට රණ්ඩු උනාට මැරෙන්න කියල යෑ.මගෙ අම්මනෙ,මමයි ඔයයි රණ්ඩු වෙන්නෙ නැතුව එහා ගෙදර එකා එක්ක රණ්ඩු වෙන්න යෑ.</p>
+                    <p>හෙට එන්න තියෙන ගමන් පරිස්සමට එන්න,ඇවිල්ල ප්‍රශ්න තව තියෙනව නම් වෙන අය ගාව ගන්නෙ නැතුව මාත් එක්කම විසදගමු</p>
+                    <p>ඉස්කොලෙ ගියෙත් නැත්තෙ බෙල්ලයි මුණයි හම යනකොට ඉස්කොලෙ යන්නෙ කොහොමද මෙ හම්ම එල්ලි එල්ලි.</p>
+                    <p>දැන් මගෙ අම්ම මේව ගැන හිතන්නෙ නැතුව පරිස්සමට එන්න ලෑස්ති වෙන්නකො.පරිස්සමට එන්න ආදරෙයි හැමදාමත් මොනව උනත්</p>
+                    <p class="letter-sign">ඔයාගෙ,<br>චූටි පුතාගෙ නිර්මාණ්‍යකි 😁❤️</p>
+                </div>
+                <button id="signLoveBtn" class="btn-love-sign"><i class="fas fa-signature"></i> Sign with Love ❤️</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Hearts Container -->
+    <div id="floatingHearts"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+            <p class="footer-quote">"Happy Mothers Day අම්මේ"</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1"></script>
+    <script src="script.js"></script>
+</body>
+</html>
